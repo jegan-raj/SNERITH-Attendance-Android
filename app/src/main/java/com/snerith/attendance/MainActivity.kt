@@ -134,13 +134,15 @@ class MainActivity : ComponentActivity() {
         return fine || coarse
     }
 
-    @Deprecated("Deprecated in Android API; retained for broad device compatibility")
-    override fun onRequestPermissionsResult(
-        requestCode: Int,
-        permissions: Array<String>,
-        grantResults: IntArray
-    ) {
-        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+  
+@Deprecated("Deprecated in Android API; retained for broad device compatibility")
+override fun onRequestPermissionsResult(
+    requestCode: Int,
+    permissions: Array<String>,
+    grantResults: IntArray
+) {
+    super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+
         if (requestCode == LOCATION_REQUEST) {
             val granted = hasLocationPermission()
             pendingGeoCallback?.invoke(pendingGeoOrigin, granted, false)
