@@ -137,7 +137,7 @@ class MainActivity : ComponentActivity() {
     @Deprecated("Deprecated in Android API; retained for broad device compatibility")
     override fun onRequestPermissionsResult(
         requestCode: Int,
-        permissions: Array<out String>,
+        permissions: Array<String>,
         grantResults: IntArray
     ) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults)
